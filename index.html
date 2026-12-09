@@ -5,13 +5,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Mancspárosító – Gazdikereső és kutya örökbefogadás</title>
-
-<meta name="description" content="Találd meg négylábú társadat a Mancspárosító segítségével! Gazdikereső kutyák, személyre szabott keresés és menhelyi örökbefogadás.">
+<title>Mancspárosító – Találd meg négylábú társadat!</title>
+<meta name="description" content="Gazdikereső kutyák, személyre szabott keresés, tudatos örökbefogadás és menhelyi csatlakozás. Minden mancs megérdemel egy otthont.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#713c91">
 
 <style>
+:root {
+    --purple: #713c91;
+    --dark-purple: #502766;
+    --pink: #b92c69;
+    --light-purple: #f3eafa;
+    --text: #403348;
+}
+
 * {
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -21,78 +28,107 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #fffafd;
-    color: #403348;
+    color: var(--text);
     line-height: 1.7;
 }
 
 header {
     background: white;
-    padding: 20px 6%;
+    padding: 18px 6%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 20px;
-    border-bottom: 1px solid #eee;
+    box-shadow: 0 3px 20px #713c9110;
 }
 
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: #713c91;
+    color: var(--purple);
+    text-decoration: none;
 }
 
 nav a {
-    color: #713c91;
+    color: var(--purple);
     text-decoration: none;
     margin: 8px;
     font-weight: bold;
     display: inline-block;
 }
 
-.hero {
-    background: linear-gradient(135deg, #f2e5fa, #fce4ee);
-    padding: 85px 20px;
-    text-align: center;
+nav a:hover {
+    color: var(--pink);
 }
 
-.paw {
-    font-size: 75px;
+.hero {
+    background: linear-gradient(135deg, #f3e5fa, #fce4ee);
+    padding: 65px 6%;
+}
+
+.hero-inner {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.eyebrow {
+    display: inline-block;
+    background: white;
+    color: var(--purple);
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 h1 {
-    font-size: clamp(32px, 5vw, 55px);
-    color: #713c91;
-    line-height: 1.2;
-    margin: 20px auto;
-    max-width: 850px;
+    font-size: clamp(36px, 4.5vw, 60px);
+    color: var(--purple);
+    line-height: 1.15;
+    margin: 25px 0;
 }
 
 .hero p {
-    font-size: 21px;
-    max-width: 720px;
-    margin: 25px auto;
+    font-size: 20px;
+    margin: 25px 0;
+}
+
+.hero-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 35px;
+    box-shadow: 0 15px 40px #713c9130;
 }
 
 .button {
     display: inline-block;
-    background: #713c91;
+    background: var(--purple);
     color: white;
-    padding: 15px 28px;
+    padding: 15px 26px;
     border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
-    margin: 8px;
+    margin: 8px 5px;
     transition: background 0.2s, transform 0.2s;
 }
 
 .button:hover {
-    background: #54276e;
+    background: var(--dark-purple);
     transform: translateY(-2px);
 }
 
 .button-pink {
-    background: #b92c69;
+    background: var(--pink);
 }
 
 .button-pink:hover {
@@ -100,57 +136,150 @@ h1 {
 }
 
 a:focus-visible {
-    outline: 3px solid #713c91;
+    outline: 3px solid var(--purple);
     outline-offset: 5px;
 }
 
+.values {
+    background: white;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px 55px;
+    color: var(--purple);
+    font-weight: bold;
+}
+
 section {
-    padding: 65px 6%;
+    padding: 75px 6%;
     text-align: center;
 }
 
 h2 {
-    color: #713c91;
-    font-size: 32px;
+    color: var(--purple);
+    font-size: clamp(28px, 4vw, 38px);
     line-height: 1.3;
+    margin-top: 0;
+}
+
+.intro {
+    max-width: 750px;
+    margin: 15px auto 35px;
+    font-size: 18px;
 }
 
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 25px;
+    gap: 28px;
     max-width: 1100px;
-    margin: 35px auto;
+    margin: 40px auto;
 }
 
 .card {
     background: white;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 5px 25px #713c9112;
+    padding: 35px 28px;
+    border-radius: 24px;
+    border: 1px solid #eee4f3;
+    box-shadow: 0 8px 30px #713c910c;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }
 
 .card span {
-    font-size: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--light-purple);
+    font-size: 34px;
 }
 
 .card h3 {
-    color: #713c91;
+    color: var(--purple);
+    font-size: 23px;
+}
+
+.photo-section {
+    background: #f9f0f7;
+}
+
+.photo-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.photo-text {
+    text-align: left;
+}
+
+.photo-text p {
+    font-size: 18px;
 }
 
 .shelters {
-    background: #f3eafa;
+    background: var(--light-purple);
 }
 
-.about {
+.plans {
     max-width: 850px;
-    margin: auto;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.plus {
+    border: 2px solid var(--purple);
+    background: linear-gradient(180deg, #ffffff, #fbf3ff);
+}
+
+.plan-label {
+    background: var(--purple);
+    color: white;
+    padding: 5px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
 .price {
-    font-size: 28px;
+    font-size: 34px;
     font-weight: bold;
-    color: #713c91;
+    color: var(--purple);
+    margin: 15px 0;
+}
+
+.price small {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    line-height: 2.2;
 }
 
 .note {
@@ -158,47 +287,104 @@ h2 {
     color: #66566f;
 }
 
-footer {
-    background: #593173;
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
+.about {
+    max-width: 850px;
+    margin: auto;
 }
 
-@media (max-width: 600px) {
+.about p {
+    font-size: 18px;
+}
+
+.heart {
+    font-size: 48px;
+}
+
+.cta {
+    background: linear-gradient(135deg, #713c91, #a54b91);
+    color: white;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta .button {
+    background: white;
+    color: var(--purple);
+}
+
+.cta .button:hover {
+    background: #f3eafa;
+}
+
+footer {
+    background: #502766;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer strong {
+    font-size: 24px;
+}
+
+footer a {
+    color: white;
+}
+
+.footer-small {
+    font-size: 14px;
+    color: #eadcf3;
+}
+
+@media (max-width: 800px) {
     header {
         justify-content: center;
         text-align: center;
     }
 
+    .hero-inner,
+    .photo-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-content,
+    .photo-text {
+        text-align: center;
+    }
+
     .hero {
-        padding: 45px 20px;
+        padding: 45px 5%;
     }
 
-    .hero p {
-        font-size: 18px;
+    .hero-image {
+        height: 320px;
     }
 
-    .paw {
-        font-size: 55px;
+    .photo-grid img {
+        height: 280px;
+    }
+
+    section {
+        padding: 45px 5%;
     }
 
     .button {
         display: block;
-        max-width: 320px;
+        max-width: 350px;
         margin: 12px auto;
-    }
-
-    section {
-        padding: 40px 5%;
     }
 
     .cards {
         grid-template-columns: 1fr;
     }
 
-    h2 {
-        font-size: 27px;
+    .values {
+        gap: 12px;
+        flex-direction: column;
+        text-align: center;
     }
 }
 
@@ -214,7 +400,9 @@ footer {
 <body>
 
 <header>
-    <div class="logo">🐾 Mancspárosító</div>
+    <a class="logo" href="#kezdolap">
+        🐾 Mancspárosító
+    </a>
 
     <nav aria-label="Fő navigáció">
         <a href="#kezdolap">Kezdőlap</a>
@@ -228,63 +416,92 @@ footer {
 
 <section class="hero" id="kezdolap">
 
-    <div class="paw" aria-hidden="true">🐶 🐾 🐱</div>
+    <div class="hero-inner">
 
-    <h1>Minden mancs megérdemel egy otthont.</h1>
+        <div class="hero-content">
 
-    <p>
-        Találd meg négylábú társadat!
-        Segítünk, hogy a gazdikereső állatok
-        és a szerető otthonok egymásra találjanak.
-    </p>
+            <div class="eyebrow">
+                🐾 Együtt az állatokért
+            </div>
 
-    <a class="button"
-       href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
-       target="_blank" rel="noopener noreferrer">
-        🐾 Gazdit kereső kutyák
-    </a>
+            <h1>
+                Minden mancs megérdemel egy otthont.
+            </h1>
 
-    <a class="button button-pink" href="#menhelyek">
-        Menhelyek csatlakozása
-    </a>
+            <p>
+                Valahol egy négylábú társ már rád vár.
+                Segítünk, hogy a gazdikereső állatok
+                és a szerető otthonok egymásra találjanak.
+            </p>
+
+            <a class="button"
+               href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+               target="_blank" rel="noopener noreferrer">
+                🐾 Gazdit kereső kutyák
+            </a>
+
+            <a class="button button-pink"
+               href="#menhelyek">
+                Menhelyek csatlakozása
+            </a>
+
+        </div>
+
+        <div>
+            <img class="hero-image"
+                 src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                 alt="Barátságos golden retriever kutya"
+                 fetchpriority="high">
+        </div>
+
+    </div>
 
 </section>
+
+<div class="values">
+    <span>❤️ Szeretet és gondoskodás</span>
+    <span>🐾 Ingyenes gazdikereső</span>
+    <span>🏡 Tudatos örökbefogadás</span>
+</div>
 
 <section id="gazdikereso">
 
     <h2>Találd meg a hozzád illő kutyát!</h2>
 
-    <p>
+    <p class="intro">
         Minden kutya egyedi, ahogyan minden gazdi is.
-        Ismerd meg a személyre szabott gazdikeresőnket!
+        A Mancspárosító segít megtalálni az életmódodhoz
+        és körülményeidhez illő négylábú társadat.
     </p>
 
     <div class="cards">
 
         <article class="card">
-            <span>🔍</span>
+            <span aria-hidden="true">🔍</span>
             <h3>Személyre szabott keresés</h3>
             <p>
-                Találd meg az életmódodhoz és
-                körülményeidhez illő kutyát.
+                Találd meg az életmódodhoz,
+                otthonodhoz és lehetőségeidhez
+                illő kutyát.
             </p>
         </article>
 
         <article class="card">
-            <span>❤️</span>
+            <span aria-hidden="true">❤️</span>
             <h3>Tudatos örökbefogadás</h3>
             <p>
-                Segítünk megtalálni azt a társat,
-                akivel boldog közös élet várhat rátok.
+                Ismerd meg a hozzád illő kutyákat,
+                hogy felelősen dönthess
+                leendő társadról.
             </p>
         </article>
 
         <article class="card">
-            <span>🏡</span>
+            <span aria-hidden="true">🏡</span>
             <h3>Új esély, új otthon</h3>
             <p>
                 Adj esélyt egy gazdira váró kutyának,
-                hogy szerető családra találjon.
+                hogy végre szerető családra találjon.
             </p>
         </article>
 
@@ -303,43 +520,98 @@ footer {
 
 </section>
 
+<section class="photo-section">
+
+    <div class="photo-grid">
+
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+             alt="Két vidám kutya a természetben"
+             loading="lazy">
+
+        <div class="photo-text">
+
+            <h2>
+                Egy örökbefogadás két életet változtathat meg.
+            </h2>
+
+            <p>
+                Egy kutya számára az örökbefogadás
+                egy új élet kezdete.
+                Számodra pedig egy különleges barátságé.
+            </p>
+
+            <p>
+                Nem számít, hogy kicsi vagy nagy,
+                fiatal vagy idősebb.
+                Minden mancs megérdemli a szeretetet.
+            </p>
+
+            <a class="button"
+               href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+               target="_blank" rel="noopener noreferrer">
+                Ismerd meg a gazdikeresőt
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
 <section class="shelters" id="menhelyek">
 
     <h2>Menhelyeknek és állatmentőknek</h2>
 
-    <p>
-        Csatlakozz a Mancspárosító közösségéhez,
-        és segítsünk együtt minél több állatnak otthont találni!
+    <p class="intro">
+        Csatlakozz a Mancspárosító közösségéhez!
+        Dolgozzunk együtt azért, hogy minél több
+        gazdikereső kutya találjon szerető otthonra.
     </p>
 
-    <div class="cards">
+    <div class="cards plans">
 
-        <article class="card">
-            <span>🐾</span>
+        <article class="card plan">
+
+            <span aria-hidden="true">🐾</span>
+
             <h3>Ingyenes alapcsomag</h3>
-            <p>
-                Menhelyi regisztráció és gazdikereső
-                kutyák bemutatása.
-            </p>
 
             <div class="price">0 Ft</div>
 
+            <ul class="features">
+                <li>✓ Menhelyi regisztráció</li>
+                <li>✓ Gazdikereső kutyák feltöltése</li>
+                <li>✓ Kutyák adatainak szerkesztése</li>
+                <li>✓ Megjelenés a gazdikeresőben</li>
+            </ul>
+
         </article>
 
-        <article class="card">
-            <span>⭐</span>
+        <article class="card plan plus">
+
+            <div class="plan-label">
+                KIEMELT MEGJELENÉS
+            </div>
+
+            <span aria-hidden="true">⭐</span>
+
             <h3>Menhely Plusz</h3>
-            <p>
-                Kiemelt megjelenés és előresorolás
-                a gazdikeresőben.
+
+            <div class="price">
+                2 990 Ft <small>/ 30 nap</small>
+            </div>
+
+            <ul class="features">
+                <li>✓ Az alapcsomag funkciói</li>
+                <li>✓ Kiemelt kutyák megjelölése</li>
+                <li>✓ Előresorolás a gazdikeresőben</li>
+                <li>✓ Egyszeri fizetés</li>
+            </ul>
+
+            <p class="note">
+                Automatikus megújulás nélkül.
             </p>
 
-            <div class="price">2 990 Ft / 30 nap</div>
-
-            <p>
-                Egyszeri fizetés,
-                automatikus megújulás nélkül.
-            </p>
         </article>
 
     </div>
@@ -351,8 +623,8 @@ footer {
     </a>
 
     <p class="note">
-        Az alkalmazás megnyitása után válaszd
-        a menhelyi admin felületet.
+        Az alkalmazás megnyitása után
+        válaszd a menhelyi admin felületet.
     </p>
 
 </section>
@@ -361,36 +633,75 @@ footer {
 
     <div class="about">
 
+        <div class="heart" aria-hidden="true">❤️</div>
+
         <h2>A Mancspárosító küldetése</h2>
 
         <p>
-            Hiszünk abban, hogy minden állat megérdemli
-            a szeretetet, a biztonságot és egy igazi otthont.
+            Hiszünk abban, hogy minden állat
+            megérdemli a szeretetet, a biztonságot
+            és egy igazi otthont.
         </p>
 
         <p>
-            A Mancspárosító azért jött létre, hogy
-            összekapcsolja a gazdikereső állatokat,
+            A Mancspárosító azért jött létre,
+            hogy összekapcsolja a gazdikereső állatokat,
             a menhelyeket és a leendő örökbefogadókat.
         </p>
 
         <p>
             Célunk, hogy a technológia segítségével
-            minél több boldog találkozás szülessen.
+            minél több boldog találkozás szülessen,
+            és egyetlen mancs se maradjon esély nélkül.
         </p>
 
-        <h3>Együtt az állatokért! ❤️</h3>
+        <h3>Együtt az állatokért!</h3>
 
     </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Talán éppen rád vár valaki...</h2>
+
+    <p>
+        Tedd meg az első lépést
+        egy életre szóló barátság felé.
+    </p>
+
+    <a class="button"
+       href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+       target="_blank" rel="noopener noreferrer">
+        🐾 Megkeresem a négylábú társamat
+    </a>
 
 </section>
 
 </main>
 
 <footer>
+
     <strong>🐾 Mancspárosító</strong>
+
     <p>Minden mancs megérdemel egy otthont.</p>
-    <p>© 2026 Mancspárosító.hu</p>
+
+    <p>
+        <a href="#kezdolap">Kezdőlap</a> ·
+        <a href="#gazdikereso">Gazdikereső</a> ·
+        <a href="#menhelyek">Menhelyeknek</a> ·
+        <a href="#rolunk">Rólunk</a>
+    </p>
+
+    <p class="footer-small">
+        © 2026 Mancspárosító.hu
+    </p>
+
+    <p class="footer-small">
+        A bemutatkozó fényképek illusztrációk.
+        Fotók: Unsplash.
+    </p>
+
 </footer>
 
 </body>
