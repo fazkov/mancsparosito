@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mancspárosító – Gazdikereső és kutya örökbefogadás</title>
+
+<meta name="description" content="Találd meg négylábú társadat a Mancspárosító segítségével! Gazdikereső kutyák, személyre szabott keresés és menhelyi örökbefogadás.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#713c91">
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffafd;
+    color: #403348;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #713c91;
+}
+
+nav a {
+    color: #713c91;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero {
+    background: linear-gradient(135deg, #f2e5fa, #fce4ee);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.paw {
+    font-size: 75px;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    color: #713c91;
+    line-height: 1.2;
+    margin: 20px auto;
+    max-width: 850px;
+}
+
+.hero p {
+    font-size: 21px;
+    max-width: 720px;
+    margin: 25px auto;
+}
+
+.button {
+    display: inline-block;
+    background: #713c91;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+}
+
+.button:hover {
+    background: #54276e;
+}
+
+.button-pink {
+    background: #b92c69;
+}
+
+.button-pink:hover {
+    background: #932050;
+}
+
+section {
+    padding: 65px 6%;
+    text-align: center;
+}
+
+h2 {
+    color: #713c91;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #713c9112;
+}
+
+.card span {
+    font-size: 42px;
+}
+
+.card h3 {
+    color: #713c91;
+}
+
+.shelters {
+    background: #f3eafa;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+}
+
+footer {
+    background: #593173;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .button {
+        display: block;
+        max-width: 320px;
+        margin: 12px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🐾 Mancspárosító</div>
+
+    <nav>
+        <a href="#kezdolap">Kezdőlap</a>
+        <a href="#gazdikereso">Gazdikereső</a>
+        <a href="#menhelyek">Menhelyeknek</a>
+        <a href="#rolunk">Rólunk</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="kezdolap">
+
+    <div class="paw">🐶 🐾 🐱</div>
+
+    <h1>Minden mancs megérdemel egy otthont.</h1>
+
+    <p>
+        Találd meg négylábú társadat!
+        Segítünk, hogy a gazdikereső állatok
+        és a szerető otthonok egymásra találjanak.
+    </p>
+
+    <a class="button" href="#gazdikereso">
+        🐾 Gazdit kereső kutyák
+    </a>
+
+    <a class="button button-pink" href="#menhelyek">
+        Menhelyek csatlakozása
+    </a>
+
+</section>
+
+<section id="gazdikereso">
+
+    <h2>Találd meg a hozzád illő kutyát!</h2>
+
+    <p>
+        Minden kutya egyedi, ahogyan minden gazdi is.
+        Ismerd meg a személyre szabott gazdikeresőnket!
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <span>🔍</span>
+            <h3>Személyre szabott keresés</h3>
+            <p>
+                Találd meg az életmódodhoz és
+                körülményeidhez illő kutyát.
+            </p>
+        </article>
+
+        <article class="card">
+            <span>❤️</span>
+            <h3>Tudatos örökbefogadás</h3>
+            <p>
+                Segítünk megtalálni azt a társat,
+                akivel boldog közös élet várhat rátok.
+            </p>
+        </article>
+
+        <article class="card">
+            <span>🏡</span>
+            <h3>Új esély, új otthon</h3>
+            <p>
+                Adj esélyt egy gazdira váró kutyának,
+                hogy szerető családra találjon.
+            </p>
+        </article>
+
+    </div>
+
+    <p>A gazdikereső alkalmazás hamarosan innen is elérhető lesz.</p>
+
+</section>
+
+<section class="shelters" id="menhelyek">
+
+    <h2>Menhelyeknek és állatmentőknek</h2>
+
+    <p>
+        Csatlakozz a Mancspárosító közösségéhez,
+        és segítsünk együtt minél több állatnak otthont találni!
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <span>🐾</span>
+            <h3>Ingyenes alapcsomag</h3>
+            <p>
+                Menhelyi regisztráció és gazdikereső
+                kutyák bemutatása.
+            </p>
+        </article>
+
+        <article class="card">
+            <span>⭐</span>
+            <h3>Menhely Plusz</h3>
+            <p>
+                Kiemelt megjelenés és előresorolás
+                a gazdikeresőben.
+            </p>
+            <h3>2 990 Ft / 30 nap</h3>
+            <p>
+                Egyszeri fizetés,
+                automatikus megújulás nélkül.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="rolunk">
+
+    <div class="about">
+
+        <h2>A Mancspárosító küldetése</h2>
+
+        <p>
+            Hiszünk abban, hogy minden állat megérdemli
+            a szeretetet, a biztonságot és egy igazi otthont.
+        </p>
+
+        <p>
+            A Mancspárosító azért jött létre, hogy
+            összekapcsolja a gazdikereső állatokat,
+            a menhelyeket és a leendő örökbefogadókat.
+        </p>
+
+        <p>
+            Célunk, hogy a technológia segítségével
+            minél több boldog találkozás szülessen.
+        </p>
+
+        <h3>Együtt az állatokért! ❤️</h3>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <strong>🐾 Mancspárosító</strong>
+    <p>Minden mancs megérdemel egy otthont.</p>
+    <p>© 2026 Mancspárosító.hu</p>
+</footer>
+
+</body>
+</html>
