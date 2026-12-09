@@ -8,7 +8,6 @@
 <title>Mancspárosító – Gazdikereső és kutya örökbefogadás</title>
 
 <meta name="description" content="Találd meg négylábú társadat a Mancspárosító segítségével! Gazdikereső kutyák, személyre szabott keresés és menhelyi örökbefogadás.">
-
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#713c91">
 
@@ -84,10 +83,12 @@ h1 {
     text-decoration: none;
     font-weight: bold;
     margin: 8px;
+    transition: background 0.2s, transform 0.2s;
 }
 
 .button:hover {
     background: #54276e;
+    transform: translateY(-2px);
 }
 
 .button-pink {
@@ -96,6 +97,11 @@ h1 {
 
 .button-pink:hover {
     background: #932050;
+}
+
+a:focus-visible {
+    outline: 3px solid #713c91;
+    outline-offset: 5px;
 }
 
 section {
@@ -141,6 +147,17 @@ h2 {
     margin: auto;
 }
 
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #713c91;
+}
+
+.note {
+    font-size: 15px;
+    color: #66566f;
+}
+
 footer {
     background: #593173;
     color: white;
@@ -162,10 +179,33 @@ footer {
         font-size: 18px;
     }
 
+    .paw {
+        font-size: 55px;
+    }
+
     .button {
         display: block;
         max-width: 320px;
         margin: 12px auto;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto;
+        transition: none;
     }
 }
 </style>
@@ -176,7 +216,7 @@ footer {
 <header>
     <div class="logo">🐾 Mancspárosító</div>
 
-    <nav>
+    <nav aria-label="Fő navigáció">
         <a href="#kezdolap">Kezdőlap</a>
         <a href="#gazdikereso">Gazdikereső</a>
         <a href="#menhelyek">Menhelyeknek</a>
@@ -188,7 +228,7 @@ footer {
 
 <section class="hero" id="kezdolap">
 
-    <div class="paw">🐶 🐾 🐱</div>
+    <div class="paw" aria-hidden="true">🐶 🐾 🐱</div>
 
     <h1>Minden mancs megérdemel egy otthont.</h1>
 
@@ -198,7 +238,9 @@ footer {
         és a szerető otthonok egymásra találjanak.
     </p>
 
-    <a class="button" href="#gazdikereso">
+    <a class="button"
+       href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+       target="_blank" rel="noopener noreferrer">
         🐾 Gazdit kereső kutyák
     </a>
 
@@ -248,7 +290,16 @@ footer {
 
     </div>
 
-    <p>A gazdikereső alkalmazás hamarosan innen is elérhető lesz.</p>
+    <a class="button"
+       href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+       target="_blank" rel="noopener noreferrer">
+        🔍 Gazdikereső indítása
+    </a>
+
+    <p class="note">
+        A kereső használata ingyenes.
+        Az alkalmazás új böngészőlapon nyílik meg.
+    </p>
 
 </section>
 
@@ -270,6 +321,9 @@ footer {
                 Menhelyi regisztráció és gazdikereső
                 kutyák bemutatása.
             </p>
+
+            <div class="price">0 Ft</div>
+
         </article>
 
         <article class="card">
@@ -279,7 +333,9 @@ footer {
                 Kiemelt megjelenés és előresorolás
                 a gazdikeresőben.
             </p>
-            <h3>2 990 Ft / 30 nap</h3>
+
+            <div class="price">2 990 Ft / 30 nap</div>
+
             <p>
                 Egyszeri fizetés,
                 automatikus megújulás nélkül.
@@ -287,6 +343,17 @@ footer {
         </article>
 
     </div>
+
+    <a class="button button-pink"
+       href="https://allatmento-77wztnqbygzmz6jyg96syr.streamlit.app/"
+       target="_blank" rel="noopener noreferrer">
+        🏡 Menhelyi regisztráció és belépés
+    </a>
+
+    <p class="note">
+        Az alkalmazás megnyitása után válaszd
+        a menhelyi admin felületet.
+    </p>
 
 </section>
 
